@@ -1,0 +1,19 @@
+Estre repositório documenta meu aprendizado prático no linux, focado em uso cotidiano, manutenção de máquinas reais e recuperação de sistemas.
+Não é um guia teórico: são anotações de quem aprende enquanton usa:
+
+#Conteúdos
+-Recuperação de boot (initramfs)
+-Uso de fsck e sistemas de arquivos
+-Pendrive bootável e lyve systems
+-Diagnóstico de erros comuns
+-Boas práticas para máquinas antigas
+-Comandos simples (sudo, ls, cd)
+
+#Por que esse repositório existe?
+Porque aprender tecnologia sem documentar é desperdiçar aprendizado.
+Aqui registro erros, soluções e processos para consulta futura e para ajudar outras pessoas em situações semelhantes.
+
+#Filosofia
+Aprender na prática
+Erros documentados
+Compartilhar conhecmento
